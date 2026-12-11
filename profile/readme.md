@@ -12,20 +12,32 @@ Feel free to join the Github discussion until we have a stable working alpha Fre
 
 ### Projects
 
-| Project | Description | Language |
-|---------|-------------|----------|
-| [FreeTalk](https://github.com/free-network/FreeTalk) | Forum for Freenet | Rust |
-| [clover-reader](https://github.com/free-network/clover-reader) | Feed reader on Freenet: RSS/Atom/JSON feeds and Freenet apps in private and public collections, with Viso sign-in | Rust |
-| [clover-search](https://github.com/free-network/clover-search) | Full-text search engine for Freenet: crawler, extractors, and an index published into Freenet | Rust |
-| [fedlink](https://github.com/free-network/fedlink) | Bridge Freenet sites to the fediverse (ActivityPub) | Rust |
-| [maplesyrup](https://github.com/free-network/maplesyrup) | Matrix ⇄ Freenet River bridge | Rust |
-| [bumblebee](https://github.com/free-network/bumblebee) | Mirror git repositories between GitHub and Hive (Freenet) | Rust |
-| [viso-auth](https://github.com/free-network/viso-auth) | Viso sign-in credentials for Freenet apps, checked offline | Rust |
-| [sentry-relay](https://github.com/free-network/sentry-relay) | Sentry for Freenet web apps: sealed (X-Wing HPKE) reports through a Freenet inbox contract, forwarded per source by one relay daemon | Rust |
-| [libp2p-rtc](https://github.com/free-network/libp2p-rtc) | WebRTC-like peer links on rust-libp2p: hole punching, metered relays, Tor fallback | Rust |
-| [freenet-shared](https://github.com/free-network/freenet-shared) | Shared tools and contracts | Rust |
-| [freenet-app-switcher](https://github.com/free-network/freenet-app-switcher) | Chrome/Firefox extension: a 3×3 app switcher for Freenet web apps | JavaScript |
-| [nixos-infra](https://github.com/free-network/nixos-infra) | NixOS configurations of free-network hosts | Nix |
+<table>
+  <tr>
+    <th align="left">Apps</th>
+    <td valign="top"><a href="https://github.com/free-network/FreeTalk"><b>FreeTalk</b></a><br/>Forum for Freenet</td>
+    <td valign="top"><a href="https://github.com/free-network/clover-reader"><b>clover-reader</b></a><br/>Feed reader for RSS/Atom/JSON feeds and Freenet apps</td>
+    <td valign="top"><a href="https://github.com/free-network/clover-search"><b>clover-search</b></a><br/>Full-text search engine for Freenet</td>
+    <td valign="top"><a href="https://github.com/free-network/freenet-app-switcher"><b>freenet-app-switcher</b></a><br/>Chrome/Firefox 3×3 app switcher for Freenet web apps</td>
+  </tr>
+  <tr>
+    <th align="left">Bridges</th>
+    <td valign="top"><a href="https://github.com/free-network/fedlink"><b>fedlink</b></a><br/>Freenet sites ⇄ fediverse (ActivityPub)</td>
+    <td valign="top"><a href="https://github.com/free-network/maplesyrup"><b>maplesyrup</b></a><br/>Matrix ⇄ Freenet River</td>
+    <td valign="top"><a href="https://github.com/free-network/bumblebee"><b>bumblebee</b></a><br/>Mirror git repos between GitHub and Hive</td>
+  </tr>
+  <tr>
+    <th align="left">Libraries</th>
+    <td valign="top"><a href="https://github.com/free-network/libp2p-rtc"><b>libp2p-rtc</b></a><br/>WebRTC-like peer links on rust-libp2p: hole punching, relays, Tor fallback</td>
+    <td valign="top"><a href="https://github.com/free-network/viso-auth"><b>viso-auth</b></a><br/>Viso sign-in credentials for Freenet apps, checked offline</td>
+    <td valign="top"><a href="https://github.com/free-network/freenet-shared"><b>freenet-shared</b></a><br/>Shared tools and contracts</td>
+  </tr>
+  <tr>
+    <th align="left">Infrastructure</th>
+    <td valign="top"><a href="https://github.com/free-network/sentry-relay"><b>sentry-relay</b></a><br/>Sealed Sentry reports from Freenet web apps via an inbox contract</td>
+    <td valign="top"><a href="https://github.com/free-network/nixos-infra"><b>nixos-infra</b></a><br/>NixOS configurations of free-network hosts</td>
+  </tr>
+</table>
 
 <br/><br/>
 
