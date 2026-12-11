@@ -15,7 +15,7 @@ Feel free to join the Github discussion until we have a stable working alpha Fre
 <table>
   <tr>
     <th align="left">Apps</th>
-    <td valign="top"><a href="https://github.com/free-network/FreeTalk"><b>FreeTalk</b></a><br/>Forum for Freenet</td>
+    <td valign="top"><del><a href="https://github.com/free-network/FreeTalk"><b>FreeTalk</b></a><br/>Forum for Freenet</del><br/>Is developed by HostFat as <a href="https://github.com/HostFat/fora">Fora</a></td>
     <td valign="top"><a href="https://github.com/free-network/clover-reader"><b>clover-reader</b></a><br/>Feed reader for RSS/Atom/JSON feeds and Freenet apps</td>
     <td valign="top"><a href="https://github.com/free-network/clover-search"><b>clover-search</b></a><br/>Full-text search engine for Freenet</td>
     <td valign="top"><a href="https://github.com/free-network/freenet-app-switcher"><b>freenet-app-switcher</b></a><br/>Chrome/Firefox 3×3 app switcher for Freenet web apps</td>
