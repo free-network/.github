@@ -11,7 +11,7 @@ We're working on several fronts as the network is in alpha and in flux.
   <tr>
     <th align="left">Apps</th>
     <td valign="top"><del><a href="https://github.com/free-network/FreeTalk"><b>FreeTalk</b></a><br/>Forum for Freenet</del><br/>Is developed by HostFat as <a href="https://github.com/HostFat/fora">Fora</a></td>
-    <td valign="top"><a href="https://github.com/free-network/clover-reader"><b>clover-reader</b></a><br/>Feed reader for RSS/Atom/JSON feeds and Freenet apps<br/><a href="http://127.0.0.1:7509/v1/contract/web/933fpshxJ83kA3CAPRqLqqPJge1bbdbZtqLwDAfZsEvN/">» Freenet</a></td>
+    <td valign="top"><a href="https://github.com/free-network/clover-reader"><b>clover-reader</b></a><br/>Feed reader for RSS/Atom/JSON feeds and Freenet apps<br/><a href="http://127.0.0.1:7509/v1/contract/web/74GCZ122m8rqodD3NH66jQk6gwYiCQHX9p8H2sfUw2us/">» Freenet</a></td>
     <td valign="top"><a href="https://github.com/free-network/clover-search"><b>clover-search</b></a><br/>Full-text search engine for Freenet<br/><a href="http://127.0.0.1:7509/v1/contract/web/933fpshxJ83kA3CAPRqLqqPJge1bbdbZtqLwDAfZsEvN/">» Freenet</a></td>
     <td valign="top"><a href="https://github.com/free-network/freenet-app-switcher"><b>freenet-app-switcher</b></a><br/>Chrome/Firefox 3×3 app switcher for Freenet web apps</td>
   </tr>
