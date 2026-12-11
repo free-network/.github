@@ -11,15 +11,15 @@ We're working on several fronts as the network is in alpha and in flux.
   <tr>
     <th align="left">Apps</th>
     <td valign="top"><del><a href="https://github.com/free-network/FreeTalk"><b>FreeTalk</b></a><br/>Forum for Freenet</del><br/>Is developed by HostFat as <a href="https://github.com/HostFat/fora">Fora</a></td>
-    <td valign="top"><a href="https://github.com/free-network/clover-reader"><b>clover-reader</b></a><br/>Feed reader for RSS/Atom/JSON feeds and Freenet apps</td>
-    <td valign="top"><a href="https://github.com/free-network/clover-search"><b>clover-search</b></a><br/>Full-text search engine for Freenet</td>
+    <td valign="top"><a href="https://github.com/free-network/clover-reader"><b>clover-reader</b></a><br/>Feed reader for RSS/Atom/JSON feeds and Freenet apps<br/><a href="http://127.0.0.1:7509/v1/contract/web/933fpshxJ83kA3CAPRqLqqPJge1bbdbZtqLwDAfZsEvN/">» Freenet</a></td>
+    <td valign="top"><a href="https://github.com/free-network/clover-search"><b>clover-search</b></a><br/>Full-text search engine for Freenet<br/><a href="http://127.0.0.1:7509/v1/contract/web/933fpshxJ83kA3CAPRqLqqPJge1bbdbZtqLwDAfZsEvN/">» Freenet</a></td>
     <td valign="top"><a href="https://github.com/free-network/freenet-app-switcher"><b>freenet-app-switcher</b></a><br/>Chrome/Firefox 3×3 app switcher for Freenet web apps</td>
   </tr>
   <tr>
     <th align="left">Bridges</th>
-    <td valign="top"><a href="https://github.com/free-network/fedlink"><b>fedlink</b></a><br/>Freenet sites ⇄ fediverse (ActivityPub)</td>
-    <td valign="top"><a href="https://github.com/free-network/maplesyrup"><b>maplesyrup</b></a><br/>Matrix ⇄ Freenet River</td>
-    <td valign="top"><a href="https://github.com/free-network/bumblebee"><b>bumblebee</b></a><br/>Mirror git repos between GitHub and Hive</td>
+    <td valign="top"><a href="https://github.com/free-network/fedlink"><b>fedlink</b></a><br/>Freenet sites ⇄ fediverse (ActivityPub)<br/><a href="https://freenet-fedlink.com">» Website</a></td>
+    <td valign="top"><a href="https://github.com/free-network/maplesyrup"><b>maplesyrup</b></a><br/>Matrix ⇄ Freenet River<br/><a href="https://maplesyrup.space">» Website</a></td>
+    <td valign="top"><a href="https://github.com/free-network/bumblebee"><b>bumblebee</b></a><br/>Mirror git repos between GitHub and Hive<br/><a href="https://bumblebee-mirror.dev">» Website</a></td>
   </tr>
   <tr>
     <th align="left">Libraries</th>
